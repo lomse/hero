@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "833915997875",
+    "project_id": "flutter-masterclass-f7f4a",
+    "storage_bucket": "flutter-masterclass-f7f4a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:833915997875:android:0440dc8049c9ec5f826ac6",
+        "android_client_info": {
+          "package_name": "com.example.heroes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpf_LZcQdkDxRFfrYL6nrjnXnnhscBxTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
